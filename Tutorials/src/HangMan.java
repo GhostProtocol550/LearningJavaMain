@@ -3,6 +3,7 @@
 import java.io.BufferedReader;
 import java.io.FileNotFoundException;
 import java.io.FileReader;
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -14,11 +15,19 @@ public class HangMan {
         ArrayList<String> words = new ArrayList<>();
         try(BufferedReader reader = new BufferedReader(new FileReader(filePath)))
         {
+            String line;
+            while(Boolean.parseBoolean(line = String.valueOf(reader.readLine() != null)))
+            {
 
+            }
         }
-        catch (FileNotFoundException)
+        catch (FileNotFoundException e)
         {
-
+            System.out.println("Could not find file!");
+        }
+        catch (IOException e)
+        {
+            System.out.println("Something went wrong!");
         }
         /*
         String word = "pizza";
